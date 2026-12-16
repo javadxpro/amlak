@@ -1,9 +1,10 @@
 // املاک حامدی - Service Worker برای PWA
-const CACHE_NAME = 'amlak-hamedi-v27';
+const CACHE_NAME = 'amlak-hamedi-v28';
 const URLS_TO_CACHE = [
   './',
   './index.html',
   './properties.json',
+  './fonts/Vazirmatn.woff2',
   './manifest.json',
   './sitemap.xml',
   './robots.txt'
